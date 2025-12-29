@@ -249,3 +249,5 @@ export class StateManager {
 // Export singleton instance
 export const stateManager = new StateManager();
 
+
+

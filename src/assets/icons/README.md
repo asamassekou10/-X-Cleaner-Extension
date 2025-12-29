@@ -11,3 +11,5 @@ You can create these icons or use placeholder images for development.
 
 For production, create professional icons that represent the X Cleaner extension.
 
+
+
