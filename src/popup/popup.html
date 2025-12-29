@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Cleaner</title>
+    <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">X Cleaner</h1>
+            <p class="subtitle">Automated tweet & repost cleaner</p>
+        </header>
+        <div class="content-wrapper">
+
+        <div class="status-section" id="statusSection">
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-dot" id="statusDot"></span>
+                <span class="status-text" id="statusText">Ready</span>
+            </div>
+        </div>
+
+        <div class="stats-section" id="statsSection">
+            <div class="stat-item">
+                <span class="stat-label">Processed</span>
+                <span class="stat-value" id="statProcessed">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Deleted</span>
+                <span class="stat-value" id="statDeleted">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Reposts</span>
+                <span class="stat-value" id="statReposts">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Errors</span>
+                <span class="stat-value" id="statErrors">0</span>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <button class="btn btn-primary" id="startBtn">
+                <span class="btn-icon">▶</span>
+                Start Cleaning
+            </button>
+            <button class="btn btn-secondary" id="pauseBtn" disabled>
+                <span class="btn-icon">⏸</span>
+                Pause
+            </button>
+            <button class="btn btn-danger" id="stopBtn" disabled>
+                <span class="btn-icon">⏹</span>
+                Stop
+            </button>
+        </div>
+
+        <div class="info-section">
+            <p class="info-text">Navigate to your Posts or Replies tab on X</p>
+        </div>
+
+        <footer class="footer">
+            <a href="#" id="settingsLink" class="footer-link">Settings</a>
+        </footer>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
+
